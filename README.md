@@ -1,3 +1,51 @@
+
+---
+
+# 🎄 Christmas Notice ☃️
+
+This project started on 3 Dec 2016. Now 5 years later, it has become a native feature in VSCode.
+
+This extension has seen wilder success then I could over ever dreamed of, with over 10M+ downloads.
+
+I'm glad so many people found it useful, however it no longer has a purpose entering 2022 so development will no longer continue.
+
+If you enjoyed it, a coffee donation is appreciated: 
+
+🎁 [Donate](https://ko-fi.com/bracketpaircolorizer) 🎁
+
+Merry Christmas and Happy New Year!
+
+---
+
+## How to enable native bracket matching:
+(With similar color scheme as this extension)
+
+`settings.json`
+```
+{
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.guides.bracketPairsHorizontal": "active",
+    "editor.guides.highlightActiveIndentation": false,
+    "workbench.colorCustomizations": {
+        // Bracket colors
+        "editorBracketHighlight.foreground1": "#FFD700",
+        "editorBracketHighlight.foreground2": "#DA70D6",
+        "editorBracketHighlight.foreground3": "#179fff",
+        // Inactive guide colors
+        "editorBracketPairGuide.background1": "#ffd90080",
+        "editorBracketPairGuide.background2": "#CC66CC80",
+        "editorBracketPairGuide.background3": "#87CEFA80",
+        // Active guide colors
+        "editorBracketPairGuide.activeBackground1": "#ffd90080",
+        "editorBracketPairGuide.activeBackground2": "#CC66CC80",
+        "editorBracketPairGuide.activeBackground3": "#87CEFA80",
+    }
+}
+```
+
+---
+
 # Bracket Pair Colorizer 2
 
 This extension allows matching brackets to be identified with colours. The user can define which tokens to match, and which colours to use.

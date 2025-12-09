@@ -1,8 +1,8 @@
 {
     "name": "bracket-pair-colorizer-2",
-    "displayName": "Bracket Pair Colorizer 2",
+    "displayName": "[Deprecated] Bracket Pair Colorizer 2",
     "description": "A customizable extension for colorizing matching brackets",
-    "version": "0.1.4",
+    "version": "0.2.4",
     "publisher": "CoenraadS",
     "engines": {
         "vscode": "^1.45.0"
@@ -16,7 +16,7 @@
         "workspace"
     ],
     "activationEvents": [
-        "*"
+        "onStartupFinished"
     ],
     "keywords": [
         "bracket",
@@ -159,24 +159,6 @@
                     "default": [],
                     "description": "Don't colorize files of these languages",
                     "scope": "window"
-                },
-                "bracket-pair-colorizer-2.htmlStyleTagsLanguages": {
-                    "type": "array",
-                    "default": [
-                        "html",
-                        "xml"
-                    ],
-                    "description": "Languages which should colorize HTML-style tags e.g. <div> matches to </div>. This will not affect the behavior of other types of brackets",
-                    "scope": "window"
-                },
-                "bracket-pair-colorizer-2.htmlIgnoredTags": {
-                    "type": "array",
-                    "default": [
-                        "br",
-                        "hr"
-                    ],
-                    "description": "Tags which do not have a corresponding close therefore should be ignored by the HTML colorization e.g. <br>",
-                    "scope": "window"
                 }
             }
         }
@@ -187,9 +169,9 @@
     },
     "devDependencies": {
         "@types/json5": "0.0.30",
-        "@types/node": "^6.0.117",
+        "@types/node": "^6.14.13",
         "tslint": "^4.5.1",
-        "typescript": "^2.9.2"
+        "typescript": "^4.3.2"
     },
     "repository": {
         "type": "git",
@@ -197,9 +179,9 @@
     },
     "license": "SEE LICENSE IN LICENSE.md",
     "dependencies": {
-        "@types/vscode": "^1.44.0",
+        "@types/vscode": "^1.57.0",
         "escape-html": "^1.0.3",
-        "json5": "^2.1.0",
+        "json5": "^2.2.0",
         "vscode-uri": "^1.0.6"
     }
 }
